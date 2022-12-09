@@ -1,1 +1,1 @@
-Ternopil svitlo
+[Privacy policy](https://github.com/obywan/svitlo/wiki/Privacy-policy)
